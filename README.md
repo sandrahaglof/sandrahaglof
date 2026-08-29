@@ -1,4 +1,4 @@
-# Hi, I'm Sandra! 🤓
+# Hi, I'm Sandra! 🦄
 
 ### Junior AI & Machine Learning Engineer
 
