@@ -6,12 +6,12 @@ I've spent my career close to the people on the other side of the screen. Now I'
 
 ⚡ Fun fact: I've had an NFC chip implanted in my hand for over a decade, so technically I've been part machine longer than I've been a developer. 🤖
 
-#### 🛠️ Currently working with
+#### 🛠️ Currently working with:
 Python · OOP · Git & GitHub · SQL · Database design
 
-#### 🌱 Projects
+#### 🌱 Projects:
 - **Breakbot** – a Discord bot that keeps track of breaks for my class: type when you leave, and it calculates when everyone's due back
 - **Price Tracker** – an automated dashboard that keeps a small family business's website up to date (built during SheBuilds by Lovable)
 
-#### 💬 Let's connect
+#### 💬 Let's connect:
 [LinkedIn](https://www.linkedin.com/in/sandrahaglof) · sandra.haglof@proton.me
